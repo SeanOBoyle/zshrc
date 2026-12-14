@@ -31,6 +31,7 @@ zshzoo/macos conditional:is-macos
 belak/zsh-utils path:utility
 romkatv/zsh-bench kind:path
 ohmyzsh/ohmyzsh path:plugins/extract
+ohmyzsh/ohmyzsh path:plugins/brew
 so-fancy/diff-so-fancy
 
 # Other Fish-like features
